@@ -2,6 +2,7 @@
 set -euo pipefail
 
 renderer=$1
+script_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 owner=$INPUT_GITHUB_USER_NAME
 created_at=$(gh api "users/$owner" --jq .created_at)
 first_year=${created_at:0:4}
@@ -14,7 +15,7 @@ for ((year = current_year; year >= first_year; year--)); do
   light="$year.svg"
   dark="$year-dark.svg"
   SNAKE_YEAR=$year INPUT_OUTPUTS="$(printf 'dist/history/%s\ndist/history/%s?palette=github-dark' "$light" "$dark")" \
-    node --require "./scripts/snake-year.cjs" "$renderer"
+    node --require "$script_dir/snake-year.cjs" "$renderer"
   test -s "dist/history/$light" && test -s "dist/history/$dark" || exit 1
   cat >> dist/history/README.md <<END
 
