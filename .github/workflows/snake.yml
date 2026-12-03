@@ -1,34 +1,34 @@
 name: Generate Snake Animation
 
-# The SVG only depends on the contribution graph, never on repository content,
-# so a push to main has nothing to regenerate. Cron + manual run are enough.
 on:
   schedule:
-    - cron: "23 2 * * *" # daily, off the top of the hour to avoid queue spikes
+    - cron: "23 2 * * *"
   workflow_dispatch:
 
 permissions: {}
 
 concurrency:
-  group: snake
+  group: snake-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   generate:
     name: Generate
-    runs-on: [self-hosted, soliso, autcir]
+    runs-on: ubuntu-latest
     timeout-minutes: 10
-
     permissions:
-      contents: write # push the generated SVGs to the `output` branch
-
+      contents: read
     steps:
-      # Also wipes stale files left in the workspace of a self-hosted runner.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
-      - name: Generate Snake Animation
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: "24"
+          package-manager-cache: false
+
+      - name: Generate the recent calendar
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -36,8 +36,44 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
+      - name: Check out the pinned SVG renderer
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: Platane/snk
+          ref: d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+          path: .snake-renderer
+          sparse-checkout: svg-only/dist
+          persist-credentials: false
+
+      - name: Generate one calendar per year
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_GITHUB_TOKEN: ${{ github.token }}
+          INPUT_GITHUB_USER_NAME: ${{ github.repository_owner }}
+        run: bash scripts/snake-history.sh "$GITHUB_WORKSPACE/.snake-renderer/svg-only/dist/index.js"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: contribution-snakes
+          path: dist/
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    name: Publish to output
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: contribution-snakes
+          path: dist
+
+      - uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
         with:
           target_branch: output
           build_dir: dist
