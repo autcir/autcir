@@ -58,6 +58,8 @@ One Rust codebase runs every company of the holding and every client, with data 
   </picture>
 </div>
 
+[View contribution snakes by year](https://github.com/autcir/autcir/tree/output/history)
+
 ---
 
 ## ⚡ Tech Stack & Infrastructure

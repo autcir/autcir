@@ -35,3 +35,18 @@ lychee --config .lychee.toml README.md
 ```
 
 Thank you for helping keep the profile accurate. 🙏
+
+## Local contribution snake
+
+The profile owner's workstation can publish the rolling and yearly SVGs while
+GitHub Actions is unavailable. Use the existing GitHub CLI login and run
+`nice -n 15 bash scripts/snake-local.sh` from the checked-out branch. The
+script requires Git, Node.js, GitHub CLI and flock. It fetches the same pinned
+renderer as the workflow and pushes only when the generated files change.
+
+On the workstation running the daily user timer, stop it before restoring
+Actions publishing:
+
+```sh
+systemctl --user disable --now autcir-snake.timer
+```
