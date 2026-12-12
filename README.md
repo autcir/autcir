@@ -25,8 +25,8 @@
 
 | Brand | Domain | Role & Platform |
 | --- | --- | --- |
-| ⚙️ **er0s** | [studiocentos.com/er0s](https://studiocentos.com/er0s) | The digital office: deterministic kernel + 6 AI roles (CEO, CFO, CTO, COO, CBO, CLO) sharing one Brain, with a human approval gate — installed by hand on your own European server |
-| 🏢 **StudioCentOS** | [studiocentos.com](https://studiocentos.com) | Ciro's software & AI studio — websites, digital offices and automations for professional studios and small businesses |
+| ⚙️ **EROS** | [studiocentos.com/er0s](https://studiocentos.com/er0s) | One business operating system with Financial, Legal and APS editions. Shared Rust core, vertical packages, isolated customer workspaces and human approval controls |
+| 🏢 **StudioCentOS** | [studiocentos.com](https://studiocentos.com) | The commercial brand and EROS portfolio of Ciro Autuori, a self-employed software developer (autónomo) based in Spain |
 | 🧬 **my0s** | [my0s.com](https://my0s.com) | Your personal space online: @username showcase and QR, CV in PDF, linked-notes Second Brain |
 | 🛒 **markettina** | [markettina.com](https://markettina.com) (paused) | Curated tech & desk-products store — only what passes the field use test enters the catalog |
 | 🏙️ **salernos** | [salernos.it](https://salernos.it) | Independent guide to Salerno: what to see, eat and do, Luci d'Artista, getting around; free for local businesses to join |
@@ -38,7 +38,7 @@
 
 ## 🔧 Building Now — er0s Architecture
 
-One Rust codebase runs every company of the holding and every client, with data isolated per organization:
+One Rust codebase runs EROS across customer workspaces, with data isolated per organization:
 
 - **Engine** (`er0s-*` crates, Rust) — the agent runtime: providers, the native Brain (memory + lessons), permissions and guardrails. No vendored forks, fully ours.
 - **Laya** — local System1 decision engine: decides among closed options on the small on-server model, never authoritative over what it decides (replaces external judgment).
@@ -88,5 +88,5 @@ One Rust codebase runs every company of the holding and every client, with data 
 ---
 
 <div align="center">
-  <sub>© 2026 Ciro Autuori · Autuori Holding</sub>
+  <sub>© 2026 Ciro Autuori · AutCir / StudioCentOS</sub>
 </div>
