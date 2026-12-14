@@ -16,6 +16,10 @@ uses [Semantic Versioning](https://semver.org/) for its tags.
 
 ### Changed
 
+- Profile brought up to date: Kepler added as the project being built; Openvidia
+  description matches its repository; markettina no longer marked as paused;
+  my0s removed (its domain now serves studiocentos.com); Whispy and ArchLOQ
+  removed (their links answer 404)
 - Every workflow runs on the `soliso-autcir-autcir` runner, labels
   `[self-hosted, soliso, autcir]`
 - Key repositories: ArchLOQ added; R3F Rules removed (the repository no
