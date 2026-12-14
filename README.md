@@ -25,10 +25,10 @@
 
 | Brand | Domain | Role & Platform |
 | --- | --- | --- |
+| 🛰️ **Kepler** | [github.com/autcir/kepler](https://github.com/autcir/kepler) | Open source (beta): a workspace for engineering with coding agents. Orders, isolated git worktrees, a second model that reviews |
 | ⚙️ **EROS** | [studiocentos.com/er0s](https://studiocentos.com/er0s) | One business operating system with Financial, Legal and APS editions. Shared Rust core, vertical packages, isolated customer workspaces and human approval controls |
 | 🏢 **StudioCentOS** | [studiocentos.com](https://studiocentos.com) | The commercial brand and EROS portfolio of Ciro Autuori, a self-employed software developer (autónomo) based in Spain |
-| 🧬 **my0s** | [my0s.com](https://my0s.com) | Your personal space online: @username showcase and QR, CV in PDF, linked-notes Second Brain |
-| 🛒 **markettina** | [markettina.com](https://markettina.com) (paused) | Curated tech & desk-products store — only what passes the field use test enters the catalog |
+| 🛒 **markettina** | [markettina.com](https://markettina.com) | Product rankings: browse the catalog and compare store offers |
 | 🏙️ **salernos** | [salernos.it](https://salernos.it) | Independent guide to Salerno: what to see, eat and do, Luci d'Artista, getting around; free for local businesses to join |
 | 🎬 **AutCir** | [youtube.com/@autcir](https://www.youtube.com/@autcir) · [autcir.studiocentos.com](https://autcir.studiocentos.com) | YouTube channel (Italian, audio in 5 languages): I really test AI tools and automation on real work, mistakes included |
 
@@ -36,7 +36,18 @@
 
 ---
 
-## 🔧 Building Now — er0s Architecture
+## 🛰️ Building Now — Kepler
+
+You describe a change, an orchestrator writes the orders, coding CLIs carry them out in their own git
+worktrees, a second model reviews, and the result lands on a branch. Nothing is merged for you.
+
+- **Rust control plane** (Axum, SQLx, PostgreSQL) with a React workspace, moving to Rust only.
+- Projects with their own agent teams, a board, automations and a Brain of linked notes.
+- [Latest release](https://github.com/autcir/kepler/releases/latest) · [How it works](https://github.com/autcir/kepler#how-it-works) · Apache-2.0
+
+---
+
+## 🔧 EROS Architecture
 
 One Rust codebase runs EROS across customer workspaces, with data isolated per organization:
 
@@ -79,10 +90,9 @@ One Rust codebase runs EROS across customer workspaces, with data isolated per o
 
 ## 🚀 Key Open-Source Repositories
 
-- ⚡ [**Openvidia**](https://github.com/autcir/openvidia) — Multi-key proxy for NVIDIA NIM with native desktop dashboard: auto-rotation, cooldowns, RPM limiting, Claude Code + Codex CLI + opencode support
-- 🎙️ [**Whispy**](https://github.com/autcir/whispy) — Local & multi-provider voice dictation for Linux (whisper.cpp, Groq, OpenAI, Faster-Whisper) — hold a key, speak, release
+- 🛰️ [**Kepler**](https://github.com/autcir/kepler) — Command center for engineering with autonomous agents: Rust control plane, React workspace, PostgreSQL
+- ⚡ [**Openvidia**](https://github.com/autcir/openvidia) — Multi-key proxy for NVIDIA NIM in Rust: key rotation, smart routing, live traffic metrics and a browser dashboard. Works with OpenCode, Codex CLI, Claude Code and Antigravity
 - 💻 [**ArchLegion**](https://github.com/autcir/archlegion) — Automated Arch Linux DevOps workstation setup for Lenovo Legion (GPU switching, hardening, NVIDIA Optimus)
-- 💻 [**ArchLOQ**](https://github.com/autcir/archloq) — Automated Arch Linux setup for Lenovo LOQ 17IRX10 (NVIDIA Blackwell RTX 5060, power/fan/CPU tuning, KDE Plasma Wayland dotfiles)
 - 🦐 [**Awesome Salerno**](https://github.com/autcir/awesome-salerno) — Curated list of resources for Salerno, the Amalfi Coast and the Cilento
 
 ---
