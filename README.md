@@ -25,11 +25,15 @@
 
 | Brand | Domain | Role & Platform |
 | --- | --- | --- |
-| 🛰️ **Kepler** | [github.com/autcir/kepler](https://github.com/autcir/kepler) | Open source (beta): a workspace for engineering with coding agents. Orders, isolated git worktrees, a second model that reviews |
+| 🛰️ **Kepler** | [kepler.studiocentos.com](https://kepler.studiocentos.com) | Open source (beta): a workspace for engineering with coding agents. Orders, isolated git worktrees, a second model that reviews |
+| ⚡ **OpenVidia** | [openvidia.studiocentos.com](https://openvidia.studiocentos.com) | Open source: a small local proxy that pools your AI provider keys behind one endpoint |
 | ⚙️ **EROS** | [studiocentos.com/er0s](https://studiocentos.com/er0s) | One business operating system with Financial, Legal and APS editions. Shared Rust core, vertical packages, isolated customer workspaces and human approval controls |
 | 🏢 **StudioCentOS** | [studiocentos.com](https://studiocentos.com) | The commercial brand and EROS portfolio of Ciro Autuori, a self-employed software developer (autónomo) based in Spain |
 | 🛒 **markettina** | [markettina.com](https://markettina.com) | Product rankings: browse the catalog and compare store offers |
 | 🏙️ **salernos** | [salernos.it](https://salernos.it) | Independent guide to Salerno: what to see, eat and do, Luci d'Artista, getting around; free for local businesses to join |
+| 📰 **AITG24** | [aitg24.it](https://aitg24.it/en) | News on artificial intelligence: every article states its source |
+| 📖 **BookLab** | [booklab.studiocentos.com](https://booklab.studiocentos.com) | An assistant for writing a book, from the first idea to the laid-out manuscript |
+| 📡 **Osservatorio** | [signal.studiocentos.com](https://signal.studiocentos.com/en) | Real radio telescope recordings, reopened to look for signals |
 | 🎬 **AutCir** | [youtube.com/@autcir](https://www.youtube.com/@autcir) · [autcir.studiocentos.com](https://autcir.studiocentos.com) | YouTube channel (Italian, audio in 5 languages): I really test AI tools and automation on real work, mistakes included |
 
 **Customer cases** — see [studiocentos.com](https://studiocentos.com/#prodotti).
@@ -43,7 +47,8 @@ worktrees, a second model reviews, and the result lands on a branch. Nothing is 
 
 - **Rust control plane** (Axum, SQLx, PostgreSQL) with a React workspace, moving to Rust only.
 - Projects with their own agent teams, a board, automations and a Brain of linked notes.
-- [Latest release](https://github.com/autcir/kepler/releases/latest) · [How it works](https://github.com/autcir/kepler#how-it-works) · Apache-2.0
+- Runs on your computer, on Linux: the agents use the coding tools you already have.
+- [Site](https://kepler.studiocentos.com) · [Latest release](https://github.com/autcir/kepler/releases/latest) · [How it works](https://github.com/autcir/kepler#how-it-works) · Apache-2.0
 
 ---
 
@@ -90,7 +95,7 @@ One Rust codebase runs EROS across customer workspaces, with data isolated per o
 
 ## 🚀 Key Open-Source Repositories
 
-- 🛰️ [**Kepler**](https://github.com/autcir/kepler) — Command center for engineering with autonomous agents: Rust control plane, React workspace, PostgreSQL
+- 🛰️ [**Kepler**](https://github.com/autcir/kepler) — A workspace for engineering with coding agents: Rust control plane, React workspace, PostgreSQL
 - ⚡ [**Openvidia**](https://github.com/autcir/openvidia) — Multi-key proxy for NVIDIA NIM in Rust: key rotation, smart routing, live traffic metrics and a browser dashboard. Works with OpenCode, Codex CLI, Claude Code and Antigravity
 - 💻 [**ArchLegion**](https://github.com/autcir/archlegion) — Automated Arch Linux DevOps workstation setup for Lenovo Legion (GPU switching, hardening, NVIDIA Optimus)
 - 🦐 [**Awesome Salerno**](https://github.com/autcir/awesome-salerno) — Curated list of resources for Salerno, the Amalfi Coast and the Cilento
