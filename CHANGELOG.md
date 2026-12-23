@@ -16,6 +16,8 @@ uses [Semantic Versioning](https://semver.org/) for its tags.
 
 ### Changed
 
+- Profile brought up to date: the sites of Kepler and OpenVidia, and the rows of AITG24, BookLab and
+  Osservatorio, in the words of the footer the sites share
 - Profile brought up to date: Kepler added as the project being built; Openvidia
   description matches its repository; markettina no longer marked as paused;
   my0s removed (its domain now serves studiocentos.com); Whispy and ArchLOQ
