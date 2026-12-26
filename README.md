@@ -8,10 +8,10 @@ I'm Ciro. I design whole products and put them online: database, API, interface 
 
 | Project | What it does | Latest release |
 |---|---|---|
-| [Kepler](https://github.com/autcir/kepler) | Give each coding agent its own copy of the project; a second model reviews before you do | [v0.7.0](https://github.com/autcir/kepler/releases/tag/v0.7.0), 23 Dec 2026 |
-| [OpenVidia](https://github.com/autcir/openvidia) | One local address for all your AI provider keys, with rotation and a dashboard | [v4.0.0](https://github.com/autcir/openvidia/releases/tag/v4.0.0), 25 Dec 2026 |
-| [FS25 Mod Manager](https://github.com/autcir/fs25-mod-manager) | Keeps Farming Simulator 25 mods in order on Linux, without deleting your files | [v1.0.0](https://github.com/autcir/fs25-mod-manager/releases/tag/v1.0.0), 21 Nov 2026 |
-| [ArchLegion](https://github.com/autcir/archlegion) | Sets up Arch Linux for development on a Lenovo Legion | [v1.0.0](https://github.com/autcir/archlegion/releases/tag/v1.0.0), 28 Jul 2026 |
+| [Kepler](https://github.com/autcir/kepler) | Give each coding agent its own copy of the project; a second model reviews before you do | [v0.7.0](https://github.com/autcir/kepler/releases/tag/v0.7.0), 23 Dec |
+| [OpenVidia](https://github.com/autcir/openvidia) | One local address for all your AI provider keys, with rotation and a dashboard | [v4.0.0](https://github.com/autcir/openvidia/releases/tag/v4.0.0), 25 Dec |
+| [FS25 Mod Manager](https://github.com/autcir/fs25-mod-manager) | Keeps Farming Simulator 25 mods in order on Linux, without deleting your files | [v1.0.0](https://github.com/autcir/fs25-mod-manager/releases/tag/v1.0.0), 21 Nov |
+| [ArchLegion](https://github.com/autcir/archlegion) | Sets up Arch Linux for development on a Lenovo Legion | [v1.0.0](https://github.com/autcir/archlegion/releases/tag/v1.0.0), 28 Jul |
 
 ## Products I build
 
