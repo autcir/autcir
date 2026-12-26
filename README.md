@@ -31,7 +31,7 @@ er0s is the big one: one Rust binary with the API, the agents and the memory, Po
 
 <img src="./assets/activity.svg" width="100%" alt="Daily commits on my open source and products over the last 30 days">
 
-12,362 commits from 26 Nov to 25 Dec. The commits include those of my agents and the automatic ones.
+13,336 commits from 26 Nov to 25 Dec. The commits include those of my agents and the automatic ones.
 
 ## Latest videos
 
